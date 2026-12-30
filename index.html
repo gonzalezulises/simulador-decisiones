@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulador de decisiones · Ulises González</title>
+<meta name="description" content="Dirige una empresa de software durante 8 trimestres contra tres rivales. Decide precio, producto y marca con datos.">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0F0D'/%3E%3Cpath d='M7 23h4v-6H7zm7 0h4V12h-4zm7 0h4V7h-4z' fill='%23F4F1EA'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#board">Ir al simulador</a>
+<header class="top">
+  <strong>Simulador de decisiones</strong>
+  <nav aria-label="Enlaces"><a href="https://github.com/gonzalezulises/simulador-decisiones">Código</a><a href="https://gonzalezulises.github.io/">Portafolio</a></nav>
+</header>
+<main>
+  <section class="intro">
+    <h1>Dirige una empresa de software durante ocho trimestres</h1>
+    <p>Fija el precio, reparte el presupuesto y compite por los mismos clientes con tres rivales. Gana la empresa que valga más al final.</p>
+  </section>
+  <ol class="steps" id="steps" aria-label="Avance de la partida"></ol>
+  <div class="board" id="board" tabindex="-1">
+    <form class="panel" id="form" novalidate></form>
+    <section class="market" id="market" aria-label="Resultados" tabindex="-1"></section>
+  </div>
+  <noscript>El simulador necesita JavaScript.</noscript>
+</main>
+<footer>
+  <p>Empresas, clientes y montos son ficticios. El modelo es una simplificación con fines didácticos y no predice mercados reales.</p>
+  <p>Ulises González · Licencia MIT</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
